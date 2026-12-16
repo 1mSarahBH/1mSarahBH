@@ -1,3 +1,11 @@
+<div align="center">
+  <img
+    src="https://github.com/user-attachments/assets/831a2574-b3eb-4f66-b164-31879ed10338"
+    width="100%"
+    alt="Sarah Alhamidi Banner"
+  />
+</div>
+
 # 💫 About Me:
 I'm an IT & Computing student with a background in Programming and Databases.<br><br>I'm interested in software development, database systems, and software quality assurance. I enjoy building practical projects, exploring new technologies, and continuously improving my technical skills.<br><br>Currently expanding my knowledge in software engineering and AI.
 
