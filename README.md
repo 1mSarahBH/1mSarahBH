@@ -7,7 +7,7 @@
 </div>
 
 <br/>
-# 💫 About Me:
+#💫 About Me:
 I'm an IT & Computing student with a background in Programming and Databases.<br><br>I'm interested in software development, database systems, and software quality assurance. I enjoy building practical projects, exploring new technologies, and continuously improving my technical skills.<br><br>Currently expanding my knowledge in software engineering and AI.
 
 
