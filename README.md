@@ -5,9 +5,9 @@
     alt="Sarah Alhamidi Banner"
   />
 </div>
-
 <br/>
-#💫 About Me:
+
+# 💫 About Me:
 I'm an IT & Computing student with a background in Programming and Databases.<br><br>I'm interested in software development, database systems, and software quality assurance. I enjoy building practical projects, exploring new technologies, and continuously improving my technical skills.<br><br>Currently expanding my knowledge in software engineering and AI.
 
 
@@ -28,17 +28,3 @@ I'm an IT & Computing student with a background in Programming and Databases.<br
 [![](https://komarev.com/ghpvc/?username=1mSarahBH&icon=0&color=3)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!--
-**1mSarahBH/1mSarahBH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
